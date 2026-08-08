@@ -617,14 +617,14 @@ appropriate license file if the project is distributed publicly.
 Add your project team here:
 
 ``` text
-Student 1: Your Name
-Student 2: Your Name
-Student 3: Your Name
-Student 4: Your Name
+Student 1:Jitendra Gaherwar
+Student 2: Nikhil Hans
+Student 3:Twinkal Dhekwar
+Student 4: Manav Biranware
 
-Guide: Your Guide Name
+Guide: Surbhi maam
 
-College: Your College Name
+College: Priyadarshini college of engineering nagpur
 ```
 
 ------------------------------------------------------------------------
